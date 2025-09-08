@@ -1,0 +1,169 @@
+* {
+    /* background-color: aquamarine; */
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+   background-color: #f6da73; 
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: #e55b7e;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    list-style-type: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+
+ul a {
+    text-decoration: none;
+    color: #f6f5f0;
+}
+
+.search-bar {
+    align-self: center;
+}
+
+.search-btn, .book-btn, .submitbtn button, .clear-btn {
+    background-color: #948f47;
+    color: #f6f5f0;
+    border: none;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.book-btn {
+    margin-top: 20px;
+}
+
+.clear-btn {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #7e7931;
+}
+
+.search-bar input{
+    background-color: #fff;
+    border-radius: 2px;
+    padding: 10px;
+    border: none;
+    outline: #948f47 solid 1px;
+    width: 210px;
+}
+
+main {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+main p {
+    max-width: 400px;
+}
+
+.titles {
+    font-size: 2em;;
+}
+
+footer {
+    /* display: flex;
+    justify-content: center; */
+    width: 100%; 
+    position: absolute;
+    bottom: 0px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+}
+
+.social-links img {
+    width: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.form-section {
+    border-radius: 5px;
+    max-width: 500px;
+    padding: 20px;
+    background-color: #ffffff80;
+}
+
+form {
+    /* border: 1px solid blue; */
+}
+
+.formdiv input, textarea {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 2px;
+    padding: 10px;
+    border: none;
+    outline: #948f47 solid 1px;
+}
+
+.thirdrow {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.contacttitles {
+    font-size: 3em;
+    color: #fff;
+}
+
+.team {
+    background-color: #ffffff80;
+    max-width: 800px;
+    margin-top: 40px;
+}
+
+.members {
+    display: flex;
+    justify-content: space-around;
+}
+
+.member {
+    max-width: 300px;
+}
+
+.search-results {
+    background-color: #ffffff80;
+    width: 400px;
+    min-height: 300px;
+    position: absolute;
+    left: 50%;
+    top: 200px;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+.card-img img {
+    width: 100px;
+}
